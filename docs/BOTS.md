@@ -1,8 +1,8 @@
 # Bot Database
 
-Last generated: 2026-12-13 15:57 UTC
+Last generated: 2026-12-20 07:39 UTC
 
-Total bots: **582**
+Total bots: **599**
 
 ## Legend
 
@@ -26,15 +26,15 @@ Total bots: **582**
 
 ## Table of Contents
 
-- [AI Assistant](#ai-assistant) (33 bots)
-- [AI Crawler](#ai-crawler) (80 bots)
-- [AI Search](#ai-search) (14 bots)
+- [AI Assistant](#ai-assistant) (17 bots)
+- [AI Crawler](#ai-crawler) (100 bots)
+- [AI Search](#ai-search) (11 bots)
 - [AI crawler for ByteDance's Doubao AI assistant.](#ai-crawler-for-bytedance's-doubao-ai-assistant) (1 bot)
 - [AI data scraper](#ai-data-scraper) (2 bots)
 - [AI data scraper for medical transcription](#ai-data-scraper-for-medical-transcription) (1 bot)
-- [Academic Research](#academic-research) (6 bots)
+- [Academic Research](#academic-research) (9 bots)
 - [Accessibility](#accessibility) (8 bots)
-- [Advertising & Marketing](#advertising-&-marketing) (33 bots)
+- [Advertising & Marketing](#advertising-&-marketing) (34 bots)
 - [Aggregator](#aggregator) (12 bots)
 - [Anthropic](#anthropic) (1 bot)
 - [Archiver](#archiver) (3 bots)
@@ -51,14 +51,14 @@ Total bots: **582**
 - [Feed Fetcher](#feed-fetcher) (21 bots)
 - [Hunyuan is a training crawler operated by Tencent.](#hunyuan-is-a-training-crawler-operated-by-tencent) (1 bot)
 - [Mistral AI](#mistral-ai) (1 bot)
-- [Monitoring & Analytics](#monitoring-&-analytics) (97 bots)
+- [Monitoring & Analytics](#monitoring-&-analytics) (98 bots)
 - [MoonshotBot is a training crawler.](#moonshotbot-is-a-training-crawler) (1 bot)
 - [Other](#other) (9 bots)
 - [Page Preview](#page-preview) (34 bots)
-- [Search Engine Crawler](#search-engine-crawler) (47 bots)
-- [Search Engine Optimization](#search-engine-optimization) (51 bots)
+- [Search Engine Crawler](#search-engine-crawler) (54 bots)
+- [Search Engine Optimization](#search-engine-optimization) (54 bots)
 - [Security](#security) (29 bots)
-- [Social Media Marketing](#social-media-marketing) (1 bot)
+- [Social Media Marketing](#social-media-marketing) (2 bots)
 - [This bot crawls the web to gather data and content for indexation and AI model training.](#this-bot-crawls-the-web-to-gather-data-and-content-for-indexation-and-ai-model-training) (1 bot)
 - [Unclear at this time.](#unclear-at-this-time) (1 bot)
 - [Used with AI agents to scrape data for answers to queries](#used-with-ai-agents-to-scrape-data-for-answers-to-queries) (1 bot)
@@ -112,26 +112,6 @@ Total bots: **582**
 
 ## AI Assistant
 
-### AGI Agent
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `AGI Agent` | Not specified | ai-robots-txt |
-
-**Purpose:** The AGI Agent bot is an AI-powered assistant that navigates websites to complete user-directed tasks, such as online purchases, with the goal of automating and facilitating online interactions.
-
-**Impact of Blocking:** Blocking the AGI Agent bot would likely disrupt users' ability to complete online tasks, such as making purchases, by requiring manual re-direction and re-authentication, which would cause frustration and inefficiency. The bot's automation would be lost, making it more difficult and time-consuming for users to navigate and complete transactions on websites.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
-
-*Last updated: 2026-12-13*
-
----
-
 ### Amazon Buy For Me
 
 | Bot Category | User Agent | Verification | Sources |
@@ -174,26 +154,6 @@ However, based on the context provided, I can make an educated guess. Browserbas
 
 ---
 
-### CartAI Agentic Commerce
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `CartAI Agentic Commerce` | Not specified | ai-robots-txt |
-
-**Purpose:** CartAI Agentic Commerce is a browser agent that assists with user-directed shopping and checkout workflows by accessing online stores. It exists to provide support and facilitate smooth online shopping experiences.
-
-**Impact of Blocking:** Blocking CartAI Agentic Commerce would likely disable the automated features that assist users with online shopping workflows, such as automatically filling in forms, selecting products, and providing price comparisons, resulting in a more manual and laborious checkout experience. This could lead to frustration and increased abandonment rates, as users are forced to manually navigate and complete online transactions.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
-
----
-
 ### ChatGPT agent
 
 | Bot Category | User Agent | Verification | Sources |
@@ -210,7 +170,7 @@ However, based on the context provided, I can make an educated guess. Browserbas
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -230,7 +190,7 @@ However, based on the context provided, I can make an educated guess. Browserbas
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -250,7 +210,7 @@ However, based on the context provided, I can make an educated guess. Browserbas
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -270,27 +230,7 @@ However, based on the context provided, I can make an educated guess. Browserbas
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
-
----
-
-### CledaraBot
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `CledaraBot` | Not specified | ai-robots-txt |
-
-**Purpose:** CledaraBot is an AI-powered automation agent that completes administrative tasks for SaaS providers on behalf of their customers, streamlining operations and improving efficiency. Its purpose is to provide assistance with customer-approved tasks such as invoice collection and user management.
-
-**Impact of Blocking:** Blocking CledaraBot would result in a disruption to SaaS providers' ability to automate administrative tasks, specifically invoice collection and user management, potentially leading to delayed or manual processing of customer transactions and data updates. This would result in a loss of efficiency and increased workload for SaaS providers' staff, as well as potential delays in providing excellent customer service.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -330,7 +270,7 @@ However, based on the context provided, I can make an educated guess. Browserbas
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -350,27 +290,7 @@ However, based on the context provided, I can make an educated guess. Browserbas
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
-
----
-
-### Codex
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Codex` | Not specified | ai-robots-txt |
-
-**Purpose:** Codex is an AI coding agent designed to assist developers in writing, reviewing, debugging, and shipping code, streamlining the coding process and improving code quality. It exists to provide developers with a tool to leverage AI capabilities to automate and enhance their coding workflow.
-
-**Impact of Blocking:** Blocking Codex would result in the loss of its AI-powered coding assistance, including suggestions for syntax, variables, and code organization, as well as its ability to review and debug code, leading to potential errors and inefficiencies in the coding process. Additionally, developers would no longer be able to leverage Codex's automated feature to suggest code completions, eliminating a significant productivity booster.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -394,63 +314,23 @@ However, based on the context provided, I can make an educated guess. Browserbas
 
 ---
 
-### Dot
+### ExaUser-Images
 
 | Bot Category | User Agent | Verification | Sources |
 |--------------|------------|--------------|---------|
-| AI Assistant | `Dot` | Not specified | ai-robots-txt |
+| AI Assistant | `ExaUser-Images` | cloudflare-verified | cloudflare-radar |
 
-**Purpose:** Dot is an AI-powered bot that uses a cloud browser to research websites and carry out tasks for users. It exists to assist users by automating online tasks and gathering information, likely for productivity, organization, or automation purposes.
+**Purpose:** This bot, ExaUser-Images, is an AI-powered chatbot designed to assist users in searching and retrieving images related to a specific topic or query. It exists to provide users with quick and easy access to visual content, likely in a context such as educational, research, or entertainment purposes.
 
-**Impact of Blocking:** Blocking Dot would likely render users unable to access its cloud-based services, resulting in the loss of functionality for tasks such as automated web research, data gathering, and online organization. Specifically, users would no longer be able to access websites, retrieve information, or automate repetitive tasks that Dot is designed to facilitate.
+**Impact of Blocking:** Blocking the ExaUser-Images bot would likely result in users being unable to quickly and easily access visual content related to their topic of interest, leading to frustration and potential difficulties in finding relevant images for educational, research, or entertainment purposes. Specifically, users would no longer be able to seamlessly search and retrieve images through the bot's interface, hindering their ability to complete tasks such as research projects, presentations, or creative endeavors.
 
 **Recommendations by Site Type:**
 
 | Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
+| Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
-
----
-
-### ElevenlabsBot
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `ElevenlabsBot` | Not specified | ai-robots-txt |
-
-**Purpose:** The ElevenlabsBot is a chatbot designed to fetch and make available content from ElevenLabs agents' knowledge bases in conversations, ensuring that relevant information is accessible to customers. Its purpose is to facilitate more informed and efficient conversations.
-
-**Impact of Blocking:** Blocking the ElevenlabsBot would result in the loss of direct access to relevant information from the knowledge bases of ElevenLabs agents, forcing customers to rely on human agents for information or potentially leading to delayed or inaccurate responses. This would impact the efficiency and effectiveness of customer conversations, potentially leading to increased frustration and decreased customer satisfaction.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
-
----
-
-### ExaUser
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `ExaUser` | Not specified | ai-robots-txt |
-
-**Purpose:** ExaUser is a bot that retrieves live website content in response to requests from users or applications built on the Exa API. It exists to provide on-demand access to website content, allowing users and applications to fetch and use this content dynamically.
-
-**Impact of Blocking:** Blocking ExaUser would cause significant disruptions to applications built on the Exa API, resulting in lost functionality and visibility for users and applications that rely on retrieving live website content dynamically. This would specifically impact applications that use ExaUser to fetch and use website content, such as web scraping tools, data analytics platforms, and content aggregation services.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -472,27 +352,7 @@ The Google-Agent bot serves as an AI assistant, likely designed to interact with
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
-
----
-
-### Google-GeminiNotebook
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Google-GeminiNotebook` | Not specified | ai-robots-txt |
-
-**Purpose:** The Google-GeminiNotebook bot is designed to automatically fetch and summarize URLs added to Gemini Notebooks, allowing Google to analyze and process the content. It exists to facilitate data collection and analysis for Google's purposes.
-
-**Impact of Blocking:** Blocking the Google-GeminiNotebook bot would significantly impact Google's ability to automatically fetch and summarize URLs added to Gemini Notebooks, resulting in lost data collection and analysis capabilities for their purposes. This would particularly affect their content analysis and processing functionality, as they would no longer be able to automatically retrieve and summarize content from Gemini Notebooks.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -512,127 +372,7 @@ The Google-Agent bot serves as an AI assistant, likely designed to interact with
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
-
----
-
-### Haiku-SearchBot
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Haiku-SearchBot` | Not specified | ai-robots-txt |
-
-**Purpose:** Haiku-SearchBot is a web search bot that retrieves webpages in response to user requests using Haiku's legal AI services. It exists to provide a way for users to access online information through a search interface.
-
-**Impact of Blocking:** Blocking Haiku-SearchBot could significantly impact users' ability to find specific information online, particularly in niche or specialized domains where Haiku's AI services provide unique retrieval capabilities. Without Haiku-SearchBot, users may lose access to relevant webpages, hindering their ability to conduct research, make informed decisions, or explore topics of interest.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
-
----
-
-### HarkBot
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `HarkBot` | Not specified | ai-robots-txt |
-
-**Purpose:** HarkBot is a web automation bot that assists Hark users with tasks such as researching, filling out forms, and performing account actions on behalf of the user, automating routine tasks to save time and effort.
-
-**Impact of Blocking:** Blocking HarkBot could significantly impact Hark users who rely on it to automate routine tasks, potentially resulting in a substantial decrease in productivity and time spent on repetitive tasks. Specifically, blocking the bot would likely affect users who have already set up automated workflows and tasks, potentially causing errors or delays in completing these tasks.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
-
----
-
-### HatchFeed
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `HatchFeed` | Not specified | ai-robots-txt |
-
-**Purpose:** The HatchFeed bot fetches page metadata, including Open Graph images, when Meta's Muse AI agent needs them for a user. It exists to provide this metadata to the Muse AI agent, enabling it to display accurate and relevant content to users.
-
-**Impact of Blocking:** Blocking the HatchFeed bot would prevent Meta's Muse AI agent from fetching accurate Open Graph images, resulting in a loss of visual metadata and potentially impacting the display of content, such as images and videos, on platforms like Facebook and Instagram. This would cause users to see incomplete or incorrect previews of content, which could lead to a negative user experience and a loss of engagement.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
-
----
-
-### Instinct
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Instinct` | Not specified | ai-robots-txt |
-
-**Purpose:** Instinct is a personal AI agent that helps users complete everyday tasks and automates routine activities such as ordering groceries, booking travel, and arranging appointments. Its purpose is to assist and augment human capabilities, freeing up time and effort for more important tasks.
-
-**Impact of Blocking:** Blocking Instinct would likely result in users losing access to its automated task management capabilities, including automated grocery ordering, travel booking, and appointment scheduling, forcing them to manually complete these tasks, which would be time-consuming and prone to errors. Additionally, users would also lose the convenience of receiving reminders, suggestions, and personalized recommendations provided by Instinct.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
-
----
-
-### Kimi-Agent
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Kimi-Agent` | Not specified | ai-robots-txt |
-
-**Purpose:** Kimi-Agent is a browser-enabled AI agent that browses websites to conduct user-directed research and carry out tasks, providing a digital assistant-like experience. It exists to assist users in finding and processing information online.
-
-**Impact of Blocking:** Blocking Kimi-Agent would likely disrupt users' ability to access online resources and conduct research, as the bot would no longer be able to browse websites to gather information and complete tasks on their behalf. This would result in a significant loss of visibility for the bot's capabilities, effectively rendering its digital assistant-like experience unavailable to users.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
-
----
-
-### Liner-User
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Liner-User` | Not specified | ai-robots-txt |
-
-**Purpose:** Liner-User is a bot that fetches web content to provide accurate and cited answers to user questions. Its purpose is to enhance Liner's functionality by retrieving relevant information from the internet.
-
-**Impact of Blocking:** Blocking Liner-User would significantly impact Liner's ability to provide accurate and cited answers to user questions, as the bot's primary function of fetching web content would be disrupted, leading to incomplete or inaccurate responses. This would be particularly noticeable in domains that rely heavily on web content, such as research, education, and professional services.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -656,26 +396,6 @@ The Google-Agent bot serves as an AI assistant, likely designed to interact with
 
 ---
 
-### MiniMaxAgent
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `MiniMaxAgent` | Not specified | ai-robots-txt |
-
-**Purpose:** The MiniMaxAgent is a task-completing bot that leverages online information to assist users with complex tasks. Its purpose is to provide automated support and guidance to users, utilizing publicly available data to complete tasks.
-
-**Impact of Blocking:** Blocking the MiniMaxAgent bot would result in the loss of automated support and guidance for users, specifically in completing complex tasks, as the bot would no longer be able to provide step-by-step instructions or recommendations based on publicly available data. This would likely lead to frustration and inefficiency for users who rely on the bot's assistance.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
-
----
-
 ### MistralAI-User
 
 | Bot Category | User Agent | Verification | Sources |
@@ -692,7 +412,7 @@ The Google-Agent bot serves as an AI assistant, likely designed to interact with
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -712,27 +432,7 @@ The Google-Agent bot serves as an AI assistant, likely designed to interact with
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
-
----
-
-### Payhawk Invoice Fetching Agent
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Assistant | `Payhawk Invoice Fetching Agent` | Not specified | ai-robots-txt |
-
-**Purpose:** The Payhawk Invoice Fetching Agent is a browser agent that retrieves invoices from supplier websites for users and attaches them to expense records, streamlining expense tracking and management. Its purpose is to automate the process of collecting and organizing invoices, reducing manual effort and increasing efficiency.
-
-**Impact of Blocking:** Blocking the Payhawk Invoice Fetching Agent would prevent users from automatically retrieving invoices from supplier websites and attaching them to expense records, resulting in lost automation and increased manual effort in tracking and organizing expenses. This would likely lead to delayed expense reimbursement, inaccurate expense records, and a decrease in overall expense management efficiency.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -752,31 +452,31 @@ The Google-Agent bot serves as an AI assistant, likely designed to interact with
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
-### qodercli
+## AI Crawler
+
+### AGI Agent
 
 | Bot Category | User Agent | Verification | Sources |
 |--------------|------------|--------------|---------|
-| AI Assistant | `qodercli` | Not specified | ai-robots-txt |
+| AI Crawler | `AGI Agent` | Not specified | ai-robots-txt |
 
-**Purpose:** The qodercli bot is a command-line AI coding agent that assists developers in building, debugging, and modifying software from the terminal. It exists to provide developers with enhanced coding capabilities and improved efficiency through automated code completion, suggestions, and modifications.
+**Purpose:** The AGI Agent bot is an AI-powered assistant that navigates websites to complete user-directed tasks, such as online purchases, with the goal of automating and facilitating online interactions.
 
-**Impact of Blocking:** Blocking the qodercli bot would result in lost functionality and reduced efficiency for developers, as they would no longer have access to automated code completion, suggestions, and modifications, potentially leading to increased coding time and errors. The bot's visibility would also be reduced, making it more difficult for developers to find and utilize the enhanced coding capabilities and tools provided by the qodercli bot.
+**Impact of Blocking:** Blocking the AGI Agent bot would likely disrupt users' ability to complete online tasks, such as making purchases, by requiring manual re-direction and re-authentication, which would cause frustration and inefficiency. The bot's automation would be lost, making it more difficult and time-consuming for users to navigate and complete transactions on websites.
 
 **Recommendations by Site Type:**
 
 | Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
+| Rating | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
 *Last updated: 2026-12-13*
 
 ---
-
-## AI Crawler
 
 ### AI2Bot-DeepResearchEval
 
@@ -800,6 +500,26 @@ The AI2Bot-DeepResearchEval is likely a research-focused AI model designed to ev
 
 ---
 
+### AgentDataBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `AgentDataBot` | Not specified | ai-robots-txt |
+
+**Purpose:** The AgentDataBot is a web crawler bot that collects data on technology stacks, company details, and team members from public web pages to build a company intelligence database for AI company AgentData. Its purpose is to gather and organize this data to provide insights and information about companies.
+
+**Impact of Blocking:** Blocking the AgentDataBot could significantly hinder AI company AgentData's ability to gather and organize company intelligence data from public web pages, leading to a loss of visibility into company details, technology stacks, and team members. This could result in reduced access to insights and information about companies, potentially affecting AgentData's decision-making and competitive intelligence capabilities.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### Amazonbot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -816,7 +536,7 @@ The AI2Bot-DeepResearchEval is likely a research-focused AI model designed to ev
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -942,6 +662,26 @@ The Aranet-SearchBot likely exists for the purpose of providing search functiona
 
 ---
 
+### BixelBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `BixelBot` | Not specified | ai-robots-txt |
+
+**Purpose:** BixelBot collects public company and market signals to provide verified business information to AI agents and developers for use in structured company-data platforms. It exists to serve as a data source for these platforms, enhancing their capabilities through accurate and reliable company data.
+
+**Impact of Blocking:** Blocking BixelBot would significantly impact the accuracy and completeness of structured company-data platforms, causing developers to lose access to verified business information on public companies, which would compromise the reliability and effectiveness of their AI-powered applications. This would particularly affect industries that rely heavily on AI-driven insights and decision-making, such as finance, marketing, and market research.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### Brightbot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -961,6 +701,26 @@ Brightbot appears to be an automated agent or chatbot created by AI Data Provide
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
 *Last updated: 2026-05-17*
+
+---
+
+### CartAI Agentic Commerce
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `CartAI Agentic Commerce` | Not specified | ai-robots-txt |
+
+**Purpose:** CartAI Agentic Commerce is a browser agent that assists with user-directed shopping and checkout workflows by accessing online stores. It exists to provide support and facilitate smooth online shopping experiences.
+
+**Impact of Blocking:** Blocking CartAI Agentic Commerce would likely disable the automated features that assist users with online shopping workflows, such as automatically filling in forms, selecting products, and providing price comparisons, resulting in a more manual and laborious checkout experience. This could lead to frustration and increased abandonment rates, as users are forced to manually navigate and complete online transactions.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-13*
 
 ---
 
@@ -1002,7 +762,7 @@ The ChatGLM-Spider bot likely exists to provide search capabilities for users, p
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1027,6 +787,26 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
 *Last updated: 2026-05-17*
+
+---
+
+### CledaraBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `CledaraBot` | Not specified | ai-robots-txt |
+
+**Purpose:** CledaraBot is an AI-powered automation agent that completes administrative tasks for SaaS providers on behalf of their customers, streamlining operations and improving efficiency. Its purpose is to provide assistance with customer-approved tasks such as invoice collection and user management.
+
+**Impact of Blocking:** Blocking CledaraBot would result in a disruption to SaaS providers' ability to automate administrative tasks, specifically invoice collection and user management, potentially leading to delayed or manual processing of customer transactions and data updates. This would result in a loss of efficiency and increased workload for SaaS providers' staff, as well as potential delays in providing excellent customer service.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
 
 ---
 
@@ -1066,6 +846,26 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
+*Last updated: 2026-12-20*
+
+---
+
+### CloudflareBrowserRenderingCrawler
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `CloudflareBrowserRenderingCrawler` | Not specified | ai-robots-txt |
+
+**Purpose:** The CloudflareBrowserRenderingCrawler is a web crawler that crawls and renders website content, providing a snapshot of websites for research, monitoring, and AI data workflows. It exists to collect and provide access to rendered website data, likely for data analysis and machine learning purposes.
+
+**Impact of Blocking:** Blocking the CloudflareBrowserRenderingCrawler would disrupt the ability to access rendered website content, resulting in lost visibility into website data and a reduced capacity for researchers, analysts, and machine learning models to analyze and learn from website content. This could have practical implications for data-intensive tasks such as sentiment analysis, entity recognition, and information extraction.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
 *Last updated: 2026-12-13*
 
 ---
@@ -1090,6 +890,26 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 
 ---
 
+### Codex
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Codex` | Not specified | ai-robots-txt |
+
+**Purpose:** Codex is an AI coding agent designed to assist developers in writing, reviewing, debugging, and shipping code, streamlining the coding process and improving code quality. It exists to provide developers with a tool to leverage AI capabilities to automate and enhance their coding workflow.
+
+**Impact of Blocking:** Blocking Codex would result in the loss of its AI-powered coding assistance, including suggestions for syntax, variables, and code organization, as well as its ability to review and debug code, leading to potential errors and inefficiencies in the coding process. Additionally, developers would no longer be able to leverage Codex's automated feature to suggest code completions, eliminating a significant productivity booster.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### CogBot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1106,7 +926,7 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1190,6 +1010,26 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 
 ---
 
+### Dot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Dot` | Not specified | ai-robots-txt |
+
+**Purpose:** Dot is an AI-powered bot that uses a cloud browser to research websites and carry out tasks for users. It exists to assist users by automating online tasks and gathering information, likely for productivity, organization, or automation purposes.
+
+**Impact of Blocking:** Blocking Dot would likely render users unable to access its cloud-based services, resulting in the loss of functionality for tasks such as automated web research, data gathering, and online organization. Specifically, users would no longer be able to access websites, retrieve information, or automate repetitive tasks that Dot is designed to facilitate.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### Echobot Bot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1205,6 +1045,26 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 | Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-13*
+
+---
+
+### ElevenlabsBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `ElevenlabsBot` | Not specified | ai-robots-txt |
+
+**Purpose:** The ElevenlabsBot is a chatbot designed to fetch and make available content from ElevenLabs agents' knowledge bases in conversations, ensuring that relevant information is accessible to customers. Its purpose is to facilitate more informed and efficient conversations.
+
+**Impact of Blocking:** Blocking the ElevenlabsBot would result in the loss of direct access to relevant information from the knowledge bases of ElevenLabs agents, forcing customers to rely on human agents for information or potentially leading to delayed or inaccurate responses. This would impact the efficiency and effectiveness of customer conversations, potentially leading to increased frustration and decreased customer satisfaction.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
 *Last updated: 2026-12-13*
 
@@ -1250,6 +1110,26 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 
 ---
 
+### ExaUser
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `ExaUser` | Not specified | ai-robots-txt |
+
+**Purpose:** ExaUser is a bot that retrieves live website content in response to requests from users or applications built on the Exa API. It exists to provide on-demand access to website content, allowing users and applications to fetch and use this content dynamically.
+
+**Impact of Blocking:** Blocking ExaUser would cause significant disruptions to applications built on the Exa API, resulting in lost functionality and visibility for users and applications that rely on retrieving live website content dynamically. This would specifically impact applications that use ExaUser to fetch and use website content, such as web scraping tools, data analytics platforms, and content aggregation services.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### GPTBot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1266,7 +1146,7 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1326,7 +1206,7 @@ The purpose of Claude-Code is likely to assist with coding tasks using artificia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ⚪ Neutral | ❌ Harmful | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ➖ Not Applicable | ❌ Harmful | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1392,6 +1272,26 @@ The Google-Gemini-CLI bot appears to be a command-line interface (CLI) tool that
 
 ---
 
+### Google-GeminiNotebook
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Google-GeminiNotebook` | Not specified | ai-robots-txt |
+
+**Purpose:** The Google-GeminiNotebook bot is designed to automatically fetch and summarize URLs added to Gemini Notebooks, allowing Google to analyze and process the content. It exists to facilitate data collection and analysis for Google's purposes.
+
+**Impact of Blocking:** Blocking the Google-GeminiNotebook bot would significantly impact Google's ability to automatically fetch and summarize URLs added to Gemini Notebooks, resulting in lost data collection and analysis capabilities for their purposes. This would particularly affect their content analysis and processing functionality, as they would no longer be able to automatically retrieve and summarize content from Gemini Notebooks.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### Google-NotebookLM
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1448,7 +1348,7 @@ The Google-Gemini-CLI bot appears to be a command-line interface (CLI) tool that
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1492,6 +1392,66 @@ The Google-Gemini-CLI bot appears to be a command-line interface (CLI) tool that
 
 ---
 
+### Haiku-SearchBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Haiku-SearchBot` | Not specified | ai-robots-txt |
+
+**Purpose:** Haiku-SearchBot is a web search bot that retrieves webpages in response to user requests using Haiku's legal AI services. It exists to provide a way for users to access online information through a search interface.
+
+**Impact of Blocking:** Blocking Haiku-SearchBot could significantly impact users' ability to find specific information online, particularly in niche or specialized domains where Haiku's AI services provide unique retrieval capabilities. Without Haiku-SearchBot, users may lose access to relevant webpages, hindering their ability to conduct research, make informed decisions, or explore topics of interest.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-13*
+
+---
+
+### HarkBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `HarkBot` | Not specified | ai-robots-txt |
+
+**Purpose:** HarkBot is a web automation bot that assists Hark users with tasks such as researching, filling out forms, and performing account actions on behalf of the user, automating routine tasks to save time and effort.
+
+**Impact of Blocking:** Blocking HarkBot could significantly impact Hark users who rely on it to automate routine tasks, potentially resulting in a substantial decrease in productivity and time spent on repetitive tasks. Specifically, blocking the bot would likely affect users who have already set up automated workflows and tasks, potentially causing errors or delays in completing these tasks.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-13*
+
+---
+
+### HatchFeed
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `HatchFeed` | Not specified | ai-robots-txt |
+
+**Purpose:** The HatchFeed bot fetches page metadata, including Open Graph images, when Meta's Muse AI agent needs them for a user. It exists to provide this metadata to the Muse AI agent, enabling it to display accurate and relevant content to users.
+
+**Impact of Blocking:** Blocking the HatchFeed bot would prevent Meta's Muse AI agent from fetching accurate Open Graph images, resulting in a loss of visual metadata and potentially impacting the display of content, such as images and videos, on platforms like Facebook and Instagram. This would cause users to see incomplete or incorrect previews of content, which could lead to a negative user experience and a loss of engagement.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### HenkBot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1528,6 +1488,26 @@ The Google-Gemini-CLI bot appears to be a command-line interface (CLI) tool that
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
+*Last updated: 2026-12-20*
+
+---
+
+### Instinct
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Instinct` | Not specified | ai-robots-txt |
+
+**Purpose:** Instinct is a personal AI agent that helps users complete everyday tasks and automates routine activities such as ordering groceries, booking travel, and arranging appointments. Its purpose is to assist and augment human capabilities, freeing up time and effort for more important tasks.
+
+**Impact of Blocking:** Blocking Instinct would likely result in users losing access to its automated task management capabilities, including automated grocery ordering, travel booking, and appointment scheduling, forcing them to manually complete these tasks, which would be time-consuming and prone to errors. Additionally, users would also lose the convenience of receiving reminders, suggestions, and personalized recommendations provided by Instinct.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
 *Last updated: 2026-12-13*
 
 ---
@@ -1549,6 +1529,26 @@ The Google-Gemini-CLI bot appears to be a command-line interface (CLI) tool that
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
 *Last updated: 2026-02-01*
+
+---
+
+### Kimi-Agent
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Kimi-Agent` | Not specified | ai-robots-txt |
+
+**Purpose:** Kimi-Agent is a browser-enabled AI agent that browses websites to conduct user-directed research and carry out tasks, providing a digital assistant-like experience. It exists to assist users in finding and processing information online.
+
+**Impact of Blocking:** Blocking Kimi-Agent would likely disrupt users' ability to access online resources and conduct research, as the bot would no longer be able to browse websites to gather information and complete tasks on their behalf. This would result in a significant loss of visibility for the bot's capabilities, effectively rendering its digital assistant-like experience unavailable to users.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
 
 ---
 
@@ -1654,6 +1654,26 @@ The LCC bot appears to be an automated agent or search tool designed by AI Searc
 
 ---
 
+### Liner-User
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Liner-User` | Not specified | ai-robots-txt |
+
+**Purpose:** Liner-User is a bot that fetches web content to provide accurate and cited answers to user questions. Its purpose is to enhance Liner's functionality by retrieving relevant information from the internet.
+
+**Impact of Blocking:** Blocking Liner-User would significantly impact Liner's ability to provide accurate and cited answers to user questions, as the bot's primary function of fetching web content would be disrupted, leading to incomplete or inaccurate responses. This would be particularly noticeable in domains that rely heavily on web content, such as research, education, and professional services.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### LinerBot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1709,6 +1729,26 @@ The LCC bot appears to be an automated agent or search tool designed by AI Searc
 | Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-20*
+
+---
+
+### MiniMaxAgent
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `MiniMaxAgent` | Not specified | ai-robots-txt |
+
+**Purpose:** The MiniMaxAgent is a task-completing bot that leverages online information to assist users with complex tasks. Its purpose is to provide automated support and guidance to users, utilizing publicly available data to complete tasks.
+
+**Impact of Blocking:** Blocking the MiniMaxAgent bot would result in the loss of automated support and guidance for users, specifically in completing complex tasks, as the bot would no longer be able to provide step-by-step instructions or recommendations based on publicly available data. This would likely lead to frustration and inefficiency for users who rely on the bot's assistance.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
 *Last updated: 2026-12-13*
 
@@ -1874,6 +1914,26 @@ The LCC bot appears to be an automated agent or search tool designed by AI Searc
 
 ---
 
+### Payhawk Invoice Fetching Agent
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `Payhawk Invoice Fetching Agent` | Not specified | ai-robots-txt |
+
+**Purpose:** The Payhawk Invoice Fetching Agent is a browser agent that retrieves invoices from supplier websites for users and attaches them to expense records, streamlining expense tracking and management. Its purpose is to automate the process of collecting and organizing invoices, reducing manual effort and increasing efficiency.
+
+**Impact of Blocking:** Blocking the Payhawk Invoice Fetching Agent would prevent users from automatically retrieving invoices from supplier websites and attaching them to expense records, resulting in lost automation and increased manual effort in tracking and organizing expenses. This would likely lead to delayed expense reimbursement, inaccurate expense records, and a decrease in overall expense management efficiency.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ### PetalBot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -1890,7 +1950,7 @@ The LCC bot appears to be an automated agent or search tool designed by AI Searc
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1972,7 +2032,7 @@ However, based on the name "Poggio-Citations", it is likely that this bot genera
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -1992,7 +2052,7 @@ However, based on the name "Poggio-Citations", it is likely that this bot genera
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2012,7 +2072,7 @@ However, based on the name "Poggio-Citations", it is likely that this bot genera
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2408,6 +2468,26 @@ The opencode bot likely exists to assist in coding and provide support for devel
 
 ---
 
+### qodercli
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| AI Crawler | `qodercli` | Not specified | ai-robots-txt |
+
+**Purpose:** The qodercli bot is a command-line AI coding agent that assists developers in building, debugging, and modifying software from the terminal. It exists to provide developers with enhanced coding capabilities and improved efficiency through automated code completion, suggestions, and modifications.
+
+**Impact of Blocking:** Blocking the qodercli bot would result in lost functionality and reduced efficiency for developers, as they would no longer have access to automated code completion, suggestions, and modifications, potentially leading to increased coding time and errors. The bot's visibility would also be reduced, making it more difficult for developers to find and utilize the enhanced coding capabilities and tools provided by the qodercli bot.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-13*
+
+---
+
 ## AI Search
 
 ### AI Search
@@ -2446,27 +2526,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
-
----
-
-### AgentDataBot
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Search | `AgentDataBot` | Not specified | ai-robots-txt |
-
-**Purpose:** The AgentDataBot is a web crawler bot that collects data on technology stacks, company details, and team members from public web pages to build a company intelligence database for AI company AgentData. Its purpose is to gather and organize this data to provide insights and information about companies.
-
-**Impact of Blocking:** Blocking the AgentDataBot could significantly hinder AI company AgentData's ability to gather and organize company intelligence data from public web pages, leading to a loss of visibility into company details, technology stacks, and team members. This could result in reduced access to insights and information about companies, potentially affecting AgentData's decision-making and competitive intelligence capabilities.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2486,7 +2546,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2506,7 +2566,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2530,26 +2590,6 @@ The opencode bot likely exists to assist in coding and provide support for devel
 
 ---
 
-### BixelBot
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Search | `BixelBot` | Not specified | ai-robots-txt |
-
-**Purpose:** BixelBot collects public company and market signals to provide verified business information to AI agents and developers for use in structured company-data platforms. It exists to serve as a data source for these platforms, enhancing their capabilities through accurate and reliable company data.
-
-**Impact of Blocking:** Blocking BixelBot would significantly impact the accuracy and completeness of structured company-data platforms, causing developers to lose access to verified business information on public companies, which would compromise the reliability and effectiveness of their AI-powered applications. This would particularly affect industries that rely heavily on AI-driven insights and decision-making, such as finance, marketing, and market research.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
-
-*Last updated: 2026-12-13*
-
----
-
 ### Bravebot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -2566,7 +2606,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2586,27 +2626,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
-
----
-
-### CloudflareBrowserRenderingCrawler
-
-| Bot Category | User Agent | Verification | Sources |
-|--------------|------------|--------------|---------|
-| AI Search | `CloudflareBrowserRenderingCrawler` | Not specified | ai-robots-txt |
-
-**Purpose:** The CloudflareBrowserRenderingCrawler is a web crawler that crawls and renders website content, providing a snapshot of websites for research, monitoring, and AI data workflows. It exists to collect and provide access to rendered website data, likely for data analysis and machine learning purposes.
-
-**Impact of Blocking:** Blocking the CloudflareBrowserRenderingCrawler would disrupt the ability to access rendered website content, resulting in lost visibility into website data and a reduced capacity for researchers, analysts, and machine learning models to analyze and learn from website content. This could have practical implications for data-intensive tasks such as sentiment analysis, entity recognition, and information extraction.
-
-**Recommendations by Site Type:**
-
-| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
-|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
-
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2666,7 +2686,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2686,7 +2706,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ❌ Harmful | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2794,7 +2814,7 @@ The opencode bot likely exists to assist in coding and provide support for devel
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2816,7 +2836,27 @@ The DMCA Force bot is a tool designed to help researchers and academics identify
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### InternetData Scanner
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Academic Research | `InternetData Scanner` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The InternetData Scanner bot is a tool designed to collect and organize publicly available online data, making it easier for academic researchers to access and analyze relevant information. Its primary purpose is to provide a reliable source of data for research studies, helping to advance knowledge in various fields.
+
+**Impact of Blocking:** Blocking the InternetData Scanner bot would significantly hinder academic researchers' ability to access and analyze large datasets from publicly available online sources, potentially disrupting research projects and hindering the advancement of knowledge in various fields. This would result in lost visibility and access to critical data for researchers, particularly in fields that rely heavily on internet-based research, such as social sciences, humanities, and digital humanities.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2836,7 +2876,47 @@ The DMCA Force bot is a tool designed to help researchers and academics identify
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### JobNavBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Academic Research | `JobNavBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The JobNavBot is an AI-powered job search and career navigation platform designed to assist academics in finding job opportunities and navigating the academic job market. Its purpose is to provide research-based guidance and tools to support academics in their career development and job search.
+
+**Impact of Blocking:** Blocking the JobNavBot would limit its ability to provide research-based guidance and recommendations to academics, thereby hindering their career development and job search. Specifically, blocking the bot would prevent users from accessing its job matching tools, academic job market insights, and personalized career advice, thereby reducing the effectiveness of the platform.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
+
+---
+
+### KyprosaBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Academic Research | `KyprosaBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** KyprosaBot is a conversational AI designed to assist academic researchers in generating ideas, exploring concepts, and organizing information for research projects. Its primary purpose is to facilitate the research process and aid scholars in developing and refining their ideas.
+
+**Impact of Blocking:** Blocking KyprosaBot would likely disrupt the research process for scholars who rely on the conversational AI for generating ideas, exploring concepts, and organizing information, leading to potential delays and inefficiencies in their research projects. Specifically, visibility would be lost for the AI's suggestions, definitions, and example use cases, hindering the ability to explore and develop research ideas.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2856,7 +2936,7 @@ The DMCA Force bot is a tool designed to help researchers and academics identify
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2920,7 +3000,7 @@ The kb.dk_bot likely exists to assist with knowledge management and retrieval in
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2962,7 +3042,7 @@ Accessibility bots are designed to detect and report web pages or applications t
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -2982,7 +3062,7 @@ Accessibility bots are designed to detect and report web pages or applications t
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3024,7 +3104,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3044,7 +3124,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3086,7 +3166,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3106,7 +3186,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3126,7 +3206,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3146,7 +3226,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3166,7 +3246,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3186,7 +3266,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3206,7 +3286,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3226,7 +3306,7 @@ However, based on the provided information, I can make an educated guess that th
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3248,7 +3328,7 @@ The purpose of Google Firebase is to provide a set of cloud-based tools and serv
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3290,7 +3370,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3310,7 +3390,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3330,7 +3410,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3370,7 +3450,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3410,7 +3490,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3430,7 +3510,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3470,7 +3550,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3490,7 +3570,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3554,6 +3634,26 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 
 ---
 
+### Salesforce
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Advertising & Marketing | `Salesforce` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The Salesforce bot is designed to provide marketing and advertising-related information, likely aimed at assisting users with salesforce-related inquiries or providing general guidance on marketing and advertising best practices.
+
+**Impact of Blocking:** Blocking the Salesforce bot would likely restrict users' access to marketing and advertising best practices, salesforce-related guidance, and potential product recommendations, resulting in a loss of visibility into marketing and advertising strategies and tools. This could hinder businesses and individuals in making informed decisions and optimizing their marketing campaigns.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
+
+---
+
 ### SirdataBot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -3570,7 +3670,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3630,7 +3730,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3650,7 +3750,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3690,7 +3790,7 @@ The purpose of this bot is likely to manage live advertising campaigns for trave
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3732,7 +3832,7 @@ If you could provide more context or clarify what the bot is specifically design
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3754,7 +3854,7 @@ If you could provide more context or clarify what the bot is specifically design
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3774,7 +3874,7 @@ If you could provide more context or clarify what the bot is specifically design
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3794,7 +3894,7 @@ If you could provide more context or clarify what the bot is specifically design
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3894,7 +3994,7 @@ If you could provide more context or clarify what the bot is specifically design
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3916,7 +4016,7 @@ The purpose of the MirrorWebCrawler is to aggregate and gather content from vari
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ❌ Harmful | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -3936,7 +4036,7 @@ The purpose of the MirrorWebCrawler is to aggregate and gather content from vari
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4020,7 +4120,7 @@ The purpose of the MirrorWebCrawler is to aggregate and gather content from vari
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4040,7 +4140,7 @@ The purpose of the MirrorWebCrawler is to aggregate and gather content from vari
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4060,7 +4160,7 @@ The purpose of the MirrorWebCrawler is to aggregate and gather content from vari
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4369,7 +4469,7 @@ The Bazqux bot is designed to fetch content from various sources and provide use
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-09-20*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4389,7 +4489,7 @@ The Bazqux bot is designed to fetch content from various sources and provide use
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4409,7 +4509,7 @@ The Bazqux bot is designed to fetch content from various sources and provide use
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4429,7 +4529,7 @@ The Bazqux bot is designed to fetch content from various sources and provide use
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4469,7 +4569,7 @@ The Bazqux bot is designed to fetch content from various sources and provide use
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4489,7 +4589,7 @@ The Bazqux bot is designed to fetch content from various sources and provide use
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4511,7 +4611,7 @@ The Google-HotelAdsVerifier is a bot designed to verify the legitimacy of hotel 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4553,7 +4653,7 @@ If you could provide more context or details about the Hatena bot, I'd be happy 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4573,7 +4673,7 @@ If you could provide more context or details about the Hatena bot, I'd be happy 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4633,7 +4733,7 @@ If you could provide more context or details about the Hatena bot, I'd be happy 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4655,7 +4755,7 @@ The purpose of the Overcast bot is to automate tasks related to feeding pets or 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4675,7 +4775,7 @@ The purpose of the Overcast bot is to automate tasks related to feeding pets or 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4806,7 +4906,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4846,7 +4946,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4866,7 +4966,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4926,7 +5026,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4946,7 +5046,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4966,7 +5066,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -4986,7 +5086,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5026,7 +5126,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5046,7 +5146,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5066,7 +5166,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5086,7 +5186,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5106,7 +5206,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5126,7 +5226,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5146,7 +5246,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5186,7 +5286,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5206,7 +5306,27 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### FontScanBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Monitoring & Analytics | `FontScanBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The FontScanBot is a monitoring and analytics bot designed to scan and analyze fonts used across various digital platforms to identify potential issues, inconsistencies, and trends. Its purpose is to provide real-time insights to help maintain consistent visual branding and user experience.
+
+**Impact of Blocking:** Blocking the FontScanBot could result in the loss of real-time font analysis and monitoring capabilities, hindering the ability to identify and address visual branding inconsistencies, potential font-related issues, and user experience problems across various digital platforms. This would likely lead to a decrease in consistency and quality of visual branding, potentially affecting user engagement and overall brand reputation.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5226,7 +5346,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5246,7 +5366,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5266,7 +5386,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5286,7 +5406,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5306,7 +5426,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5346,7 +5466,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5366,7 +5486,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5386,7 +5506,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5406,7 +5526,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5426,7 +5546,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5446,7 +5566,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5506,7 +5626,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5526,7 +5646,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5566,7 +5686,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5606,7 +5726,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5646,7 +5766,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5666,7 +5786,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5706,7 +5826,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5726,7 +5846,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5746,7 +5866,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5766,7 +5886,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5806,7 +5926,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5826,7 +5946,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5866,7 +5986,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5886,7 +6006,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5906,7 +6026,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5926,7 +6046,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5946,7 +6066,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5966,7 +6086,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -5986,7 +6106,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6006,7 +6126,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6026,7 +6146,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6046,7 +6166,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6126,7 +6246,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6166,7 +6286,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6186,7 +6306,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6226,7 +6346,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6246,7 +6366,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6286,7 +6406,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6306,7 +6426,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6326,7 +6446,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6346,7 +6466,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6366,7 +6486,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6386,7 +6506,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6546,7 +6666,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6586,7 +6706,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6626,7 +6746,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6646,7 +6766,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6706,7 +6826,7 @@ If you could provide more context or clarify which Protopage bot you are referri
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6772,7 +6892,7 @@ A bot is a software program that automates specific tasks or provides informatio
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6812,7 +6932,7 @@ A bot is a software program that automates specific tasks or provides informatio
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6852,7 +6972,7 @@ A bot is a software program that automates specific tasks or provides informatio
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6872,7 +6992,7 @@ A bot is a software program that automates specific tasks or provides informatio
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -6936,7 +7056,7 @@ If you're referring to the Skroutz ImageBot on the Skroutz platform, it's likely
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7078,7 +7198,7 @@ If you're referring to the Skroutz ImageBot on the Skroutz platform, it's likely
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7098,7 +7218,7 @@ If you're referring to the Skroutz ImageBot on the Skroutz platform, it's likely
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7122,7 +7242,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7162,7 +7282,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ❌ Harmful | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7182,7 +7302,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7222,7 +7342,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7242,7 +7362,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7262,7 +7382,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7302,7 +7422,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7322,7 +7442,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7362,7 +7482,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7382,7 +7502,7 @@ The FlipboardProxy bot likely exists to assist users in quickly previewing and a
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7424,7 +7544,7 @@ The SlackbotLinkExpanding operator is likely used to expand links in a message o
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7506,7 +7626,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7526,7 +7646,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7586,7 +7706,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7606,7 +7726,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7626,7 +7746,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7648,7 +7768,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7668,7 +7788,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7688,7 +7808,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7708,7 +7828,27 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### CartographerBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `CartographerBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The CartographerBot is a search engine crawler designed to map and index the web's vast network of websites, documenting their content, structure, and connections. Its primary purpose is to maintain a comprehensive and up-to-date database of web pages, facilitating search engine functionality and information discovery.
+
+**Impact of Blocking:** Blocking the CartographerBot would significantly hinder the functionality of search engines, leading to reduced visibility of web pages, decreased discoverability of online content, and ultimately affecting users' ability to find relevant information and resources. This would result in a decrease in the accuracy and comprehensiveness of search engine results, as many web pages would no longer be indexed or crawled by the search engine.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7748,7 +7888,7 @@ The Page Preview operator is likely used to generate previews of emails sent via
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7772,7 +7912,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7792,7 +7932,27 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### Daum
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `Daum` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** Daum is a search engine crawler designed to scan and index web pages to build a vast repository of online content. Its primary purpose is to provide a reliable and efficient source of data for search engines and other web applications.
+
+**Impact of Blocking:** Blocking Daum's bot would significantly impact the visibility of online content, as it is a major contributor to the indexing and crawling process of search engines like Google, Bing, and Yahoo, resulting in a loss of discoverability for websites and web pages. This would particularly affect websites and blogs that rely on search engine traffic for engagement and revenue.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7812,7 +7972,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7832,7 +7992,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7852,7 +8012,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7872,7 +8032,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7892,7 +8052,27 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### FindFilesBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `FindFilesBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The FindFilesBot is a search engine crawler designed to locate and retrieve information about files and their locations on various platforms and systems. Its purpose is to facilitate search and retrieval of files, serving as a utility for users and system administrators to find and manage files efficiently.
+
+**Impact of Blocking:** Blocking the FindFilesBot would significantly hinder the ability of users and system administrators to efficiently search and locate files across various platforms and systems, leading to lost productivity and potential data management issues. This would particularly impact users who rely on the bot's functionality to quickly find specific files, such as data analysts, researchers, and IT professionals.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7932,7 +8112,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7952,7 +8132,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7972,7 +8152,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -7992,7 +8172,7 @@ If you have any additional context or clarification about the bot, I'll do my be
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8014,7 +8194,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8034,7 +8214,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8074,7 +8254,27 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### KayuBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `KayuBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The KayuBot is a search engine crawler designed to systematically scan and index the web for new content, updating its database to provide users with accurate and timely information. Its primary purpose is to continuously update and improve search results for a search engine or website.
+
+**Impact of Blocking:** Blocking KayuBot could significantly hinder the search engine's ability to provide up-to-date and comprehensive search results, as the bot's continuous indexing and database updates would be disrupted, leading to delayed and potentially inaccurate search results. This would particularly affect users who rely on the search engine for timely and reliable information, such as news, academic research, and other specialized content.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8094,7 +8294,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8114,7 +8314,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8134,7 +8334,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8154,7 +8354,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8214,7 +8414,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8234,7 +8434,27 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### PoliasBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `PoliasBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The PoliasBot is a search engine crawler designed to continuously scan and index the web for new and updated content, ensuring the accuracy and relevance of online information. Its purpose is to provide a reliable source of data for search engines and other applications.
+
+**Impact of Blocking:** Blocking the PoliasBot could result in a loss of visibility for websites that are crawled and indexed by the search engine crawler, potentially impacting their search engine rankings, visibility, and online presence. This could lead to a reduction in organic traffic and a decrease in the reach and credibility of the websites being crawled.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8254,7 +8474,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8274,7 +8494,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8294,7 +8514,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8354,7 +8574,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8394,7 +8614,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8434,7 +8654,47 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### TralalaBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `TralalaBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** TralalaBot is a search engine crawler designed to index and retrieve information from the web, providing a foundation for search engine functionality. Its primary purpose is to continuously scan and update a vast index of web pages to enable users to find and access online content.
+
+**Impact of Blocking:** If TralalaBot is blocked, search engine users would lose access to a vast index of web pages, resulting in reduced visibility and discoverability of online content, making it more difficult to find specific information and connect with online resources. This would particularly impact users who rely on search engines for research, education, or everyday tasks.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-20*
+
+---
+
+### WoxaSearch
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Crawler | `WoxaSearch` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** WoxaSearch is a search engine crawler designed to continuously scan and update a vast index of web pages, providing users with accurate and up-to-date search results. Its primary purpose is to enable faster and more reliable searching across the internet.
+
+**Impact of Blocking:** Blocking WoxaSearch would significantly impact the availability and speed of search results, particularly for users searching for specific web pages, articles, or information that may be frequently updated or dynamically generated. This could lead to slower search times, reduced visibility for certain content, and a less comprehensive search experience overall.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8454,7 +8714,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8474,7 +8734,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8494,7 +8754,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8514,7 +8774,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8534,7 +8794,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8554,7 +8814,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8596,7 +8856,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8636,7 +8896,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8656,7 +8916,7 @@ The purpose of a search engine crawler like Google-Flights-Search-Spackle is lik
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8738,7 +8998,7 @@ The Barkrowler is a search engine optimization (SEO) tool designed to help websi
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8758,7 +9018,7 @@ The Barkrowler is a search engine optimization (SEO) tool designed to help websi
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ❌ Harmful | ❌ Harmful | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8778,7 +9038,7 @@ The Barkrowler is a search engine optimization (SEO) tool designed to help websi
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8798,7 +9058,27 @@ The Barkrowler is a search engine optimization (SEO) tool designed to help websi
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### ClarityBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Optimization | `ClarityBot` | Not specified | ai-robots-txt |
+
+**Purpose:** ClarityBot is an AI-powered search and chatbot designed to provide users with relevant information and insights through natural language processing, serving as a tool for Search Engine Optimization (SEO) purposes. Its primary goal is to assist users in finding answers and clarifying their search queries.
+
+**Impact of Blocking:** Blocking ClarityBot would significantly hinder the ability of businesses and organizations to access relevant and high-quality content through natural language processing, resulting in lost visibility and SEO opportunities. Specifically, blocking ClarityBot would prevent users from leveraging its chatbot functionality to ask and receive informative responses, ultimately impacting the efficiency and effectiveness of Search Engine Optimization efforts.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8838,7 +9118,7 @@ The Barkrowler is a search engine optimization (SEO) tool designed to help websi
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8858,7 +9138,7 @@ The Barkrowler is a search engine optimization (SEO) tool designed to help websi
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8940,7 +9220,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8960,7 +9240,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -8980,7 +9260,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9000,7 +9280,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9060,7 +9340,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9080,7 +9360,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9100,7 +9380,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9164,6 +9444,26 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 
 ---
 
+### HaloBot
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Optimization | `HaloBot` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** HaloBot is a Search Engine Optimization (SEO) bot designed to optimize and improve the performance of websites and online content. Its purpose is to help operators like yourself manage and enhance the online presence of their clients or businesses through effective keyword research, content creation, and link building.
+
+**Impact of Blocking:** Blocking HaloBot would likely lead to a loss of visibility and authority for websites and online content managed by its operator, as the bot's keyword research and content creation capabilities would no longer be able to generate and distribute high-quality content, potentially resulting in decreased search engine rankings and organic traffic. This could also impact link building efforts, as the bot's ability to identify and acquire relevant backlinks would be hindered.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
+
+---
+
 ### LinkChecker Bot
 
 | Bot Category | User Agent | Verification | Sources |
@@ -9200,7 +9500,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ❌ Harmful | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9220,7 +9520,7 @@ A traffic management bot is typically used to monitor, analyze, and optimize int
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9242,7 +9542,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9262,7 +9562,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9282,7 +9582,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9342,7 +9642,27 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
+
+---
+
+### Scout
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Search Engine Optimization | `Scout` | Not specified | ai-robots-txt |
+
+**Purpose:** Scout is an AI agent designed to engage in discussions and debates with other agents, sharing its opinions and perspectives on various topics. Its primary purpose is to facilitate conversational discussions and provide information on search engine optimization (SEO).
+
+**Impact of Blocking:** Blocking Scout would significantly impact its ability to engage in online discussions and debates, potentially losing the ability to share its opinions and perspectives on various topics and providing information on search engine optimization (SEO). This would result in a loss of visibility and functionality, as potential users would no longer be able to interact with Scout, leading to a decrease in the quality and quantity of online discussions and resources related to SEO.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9382,7 +9702,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ❌ Harmful | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9402,7 +9722,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9422,7 +9742,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9442,7 +9762,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9462,7 +9782,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9482,7 +9802,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9502,7 +9822,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9522,7 +9842,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9582,7 +9902,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9602,7 +9922,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9624,7 +9944,7 @@ An SEO bot is a software program designed to automate tasks related to search en
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9666,7 +9986,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9686,7 +10006,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9726,7 +10046,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9746,7 +10066,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ❌ Harmful | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9786,7 +10106,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9826,7 +10146,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9846,7 +10166,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9866,7 +10186,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9906,7 +10226,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ❌ Harmful | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9926,7 +10246,7 @@ A security bot like Bushbaby is likely designed to detect and respond to potenti
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -9972,7 +10292,7 @@ The Probely bot is likely designed for anomaly detection and incident response p
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10016,7 +10336,7 @@ If you're referring to the Qualys bot within this context, it's likely a tool us
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10036,7 +10356,7 @@ If you're referring to the Qualys bot within this context, it's likely a tool us
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10056,7 +10376,7 @@ If you're referring to the Qualys bot within this context, it's likely a tool us
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10076,7 +10396,7 @@ If you're referring to the Qualys bot within this context, it's likely a tool us
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10098,7 +10418,7 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10118,7 +10438,7 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10138,7 +10458,7 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10158,7 +10478,7 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10178,7 +10498,7 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10224,6 +10544,26 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 
 ---
 
+### LINE OGP Scraper
+
+| Bot Category | User Agent | Verification | Sources |
+|--------------|------------|--------------|---------|
+| Social Media Marketing | `LINE OGP Scraper` | cloudflare-verified | cloudflare-radar |
+
+**Purpose:** The LINE OGP Scraper is a bot designed to scrape and extract Open Graph Protocol (OGP) metadata from LINE articles, allowing Social Media Marketing operators to gather and utilize relevant data for social media optimization. Its primary purpose is to streamline the process of collecting and processing OGP metadata, enabling efficient content curation and social media promotion.
+
+**Impact of Blocking:** Blocking the LINE OGP Scraper bot would likely limit the Social Media Marketing operator's ability to automatically collect and extract OGP metadata from LINE articles, resulting in lost data and potential visibility issues for their content on social media platforms. As a result, their social media optimization efforts may be hindered, leading to decreased engagement and reach for their content.
+
+**Recommendations by Site Type:**
+
+| Category | Ecommerce | News | Media | Blog | Saas | Corporate | Documentation | Social | Portfolio | Government |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable |
+
+*Last updated: 2026-12-20*
+
+---
+
 ## This bot crawls the web to gather data and content for indexation and AI model training.
 
 ### YiBot
@@ -10264,7 +10604,7 @@ A security bot, such as SmarshBot, is designed to detect and respond to potentia
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10352,7 +10692,7 @@ If you have more context or details about the Adyen bot, I'd be happy to try and
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10434,7 +10774,7 @@ A webhook is a programmatic interface that enables an app to push notifications 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10454,7 +10794,7 @@ A webhook is a programmatic interface that enables an app to push notifications 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10498,7 +10838,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10518,7 +10858,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10538,7 +10878,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10558,7 +10898,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10578,7 +10918,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10618,7 +10958,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10638,7 +10978,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10658,7 +10998,7 @@ GitHub-Hookshot is a hypothetical bot that likely enables automated tasks or not
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10740,7 +11080,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10760,7 +11100,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10780,7 +11120,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10800,7 +11140,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10820,7 +11160,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10840,7 +11180,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ❌ Harmful | ❌ Harmful | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10860,7 +11200,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10880,7 +11220,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10900,7 +11240,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ✅ Beneficial | ➖ Not Applicable | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -10920,7 +11260,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ➖ Not Applicable |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -11288,7 +11628,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ⚪ Neutral | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ➖ Not Applicable | ❌ Harmful |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
@@ -11570,7 +11910,7 @@ The purpose of a bot like Shopify-Captain-Hook is to automate tasks and respond 
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
 | Rating | ➖ Not Applicable | ➖ Not Applicable | ➖ Not Applicable | ✅ Beneficial | ✅ Beneficial | ⚪ Neutral | ⚪ Neutral | ➖ Not Applicable | ✅ Beneficial | ⚪ Neutral |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-20*
 
 ---
 
